@@ -7,3 +7,33 @@
     padding-right: 1rem;
   }
   
+/* Ensure MathJax inline elements are visible */
+.math-inline, mjx-container[display="inline"] {
+  display: inline !important;
+  visibility: visible !important;
+  position: relative !important;
+  height: auto !important;
+  width: auto !important;
+}
+
+
+
+:root {
+  --heading-font: "DM Serif Display", Georgia, serif;
+  --body-font: "Inter", system-ui, sans-serif;
+  --mono-font: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--body-font);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6, .header .logo a {
+  font-family: var(--heading-font);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  color: #111;
+}

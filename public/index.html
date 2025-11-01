@@ -58,6 +58,23 @@
 
     </style>
 </noscript>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$','$$'], ['\\[','\\]']],
+      processEscapes: true,
+      packages: {'[+]': ['ams']},
+      macros: {
+        llbracket: '\\mathopen{\\lbrack\\!\\lbrack}',
+        rrbracket: '\\mathclose{\\rbrack\\!\\rbrack}'
+      }
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+
 </head>
 
 <body class="list" id="top">
@@ -128,6 +145,8 @@
         </ul>
     </nav>
 </header>
+
+
 <main class="main">
 <main>
     <html lang="en">

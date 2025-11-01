@@ -1,5 +1,5 @@
 ---
-title: "Rational Speech Act-learning notes"
+title: "Rational Speech Act-notes"
 date: 2025-05-06T11:41:54-04:00
 draft: false
 math: true
@@ -47,8 +47,8 @@ The **Rational Speech Act (RSA)** framework stands out as arguably the **most in
 
 ### III. The basic/standard/vanilla RSA model
 The basic **Rational Speech Act (RSA)** model treats language use as a **signaling game**. Speakers and listeners are modeled as agents who reason about:
-- a space of utterances: $ U $
-- a space of possible meanings: $ M $
+- a space of utterances: $U$
+- a space of possible meanings: $M$
 
 > What Is a Signaling Game?  
 >The RSA model builds on the idea that language use is a kind of **signaling game** — a concept borrowed from game theory (Lewis, 1969).  
@@ -68,7 +68,7 @@ The basic **Rational Speech Act (RSA)** model treats language use as a **signali
 #### 3.1 Semantic Foundation (Denotation Functions)
 RSA begins with a **literal semantics**, defined by a denotation function (see SECTION 4.1 for more explanations):
 
-$$
+$$ 
 \llbracket \cdot \rrbracket : U \rightarrow M
 $$
 
@@ -77,7 +77,7 @@ This function specifies the set of meanings that are **literally compatible** wi
 #### 3.2 Recursive Probabilistic Rules
 Building on literal semantics, RSA defines a **recursive hierarchy** of production and interpretation rules. These involve probabilistic reasoning at each level and encode pragmatic inference.
 
-#### 3.3 Literal Listener $ P_{L_0} $
+#### 3.3 Literal Listener $P_{L_0}$
 The **literal listener** interprets utterances based on their literal meaning (See SECTION 4.2 for its components and calculations). Their interpretation rule is:
 
 $$ 
@@ -85,7 +85,7 @@ P_{L_0}(m \mid u) = \delta_{m \in \llbracket u \rrbracket} \cdot P(m)
 $$
 
 This means the listener updates their prior beliefs $P(m)$
-only for meanings that are **literally compatible** with the utterance _u_. Here, $ \delta_{m \in \llbracket u \rrbracket} $ is an indicator function that returns 1 if $ m \in \llbracket u \rrbracket $, and 0 otherwise.
+only for meanings that are **literally compatible** with the utterance _u_. Here, $\delta_{m \in \llbracket u \rrbracket}$ is an indicator function that returns 1 if $m \in \llbracket u \rrbracket$, and 0 otherwise.
 
 This step enforces the **Gricean Quality maxim**, ruling out meanings that are literally false.
 

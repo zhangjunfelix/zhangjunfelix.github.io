@@ -7,18 +7,12 @@ module:
     - path: github.com/adityatelange/hugo-PaperMod
 
 
-
-
-
-
-
-
-
-
 markup:
   goldmark:
     renderer:
-      unsafe: true
+      unsafe: true  # Critical for preserving $ in markdown
+  highlight:
+    style: monokai  # Optional, but ensure no conflicting settings
 
 
 menu:

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="noindex, nofollow">
-<title>Rational Speech Act-learning notes | Jun Zhang</title>
+<title>Rational Speech Act-notes | Jun Zhang</title>
 <meta name="keywords" content="">
 <meta name="description" content="&ldquo;&hellip; one of my avowed aims is to see talking as a special case or variety of purposive, indeed rational, behavior&rdquo; (Grice, 1975: 47)
 
@@ -60,6 +60,23 @@ Probabilistic pragmatics integrates insights from formal and experimental semant
 
     </style>
 </noscript>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$','$$'], ['\\[','\\]']],
+      processEscapes: true,
+      packages: {'[+]': ['ams']},
+      macros: {
+        llbracket: '\\mathopen{\\lbrack\\!\\lbrack}',
+        rrbracket: '\\mathclose{\\rbrack\\!\\rbrack}'
+      }
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+
 </head>
 
 <body class="" id="top">
@@ -130,13 +147,15 @@ Probabilistic pragmatics integrates insights from formal and experimental semant
         </ul>
     </nav>
 </header>
+
+
 <main class="main">
 
 <article class="post-single">
   <header class="post-header">
     
     <h1 class="post-title entry-hint-parent">
-      Rational Speech Act-learning notes
+      Rational Speech Act-notes
     </h1>
     <div class="post-meta"><span title='2025-05-06 11:41:54 -0400 -0400'>May 6, 2025</span>&nbsp;·&nbsp;<span>66 min</span>
 
@@ -249,8 +268,8 @@ Probabilistic pragmatics integrates insights from formal and experimental semant
 <h3 id="iii-the-basicstandardvanilla-rsa-model">III. The basic/standard/vanilla RSA model<a hidden class="anchor" aria-hidden="true" href="#iii-the-basicstandardvanilla-rsa-model">#</a></h3>
 <p>The basic <strong>Rational Speech Act (RSA)</strong> model treats language use as a <strong>signaling game</strong>. Speakers and listeners are modeled as agents who reason about:</p>
 <ul>
-<li>a space of utterances: $ U $</li>
-<li>a space of possible meanings: $ M $</li>
+<li>a space of utterances: $U$</li>
+<li>a space of possible meanings: $M$</li>
 </ul>
 <blockquote>
 <p>What Is a Signaling Game?<br>
@@ -295,13 +314,13 @@ $$</p>
 <p>This function specifies the set of meanings that are <strong>literally compatible</strong> with each utterance. It is assumed to be shared by both speaker and listener, grounding the recursive pragmatic reasoning that follows.</p>
 <h4 id="32-recursive-probabilistic-rules">3.2 Recursive Probabilistic Rules<a hidden class="anchor" aria-hidden="true" href="#32-recursive-probabilistic-rules">#</a></h4>
 <p>Building on literal semantics, RSA defines a <strong>recursive hierarchy</strong> of production and interpretation rules. These involve probabilistic reasoning at each level and encode pragmatic inference.</p>
-<h4 id="33-literal-listener--p_l_0-">3.3 Literal Listener $ P_{L_0} $<a hidden class="anchor" aria-hidden="true" href="#33-literal-listener--p_l_0-">#</a></h4>
+<h4 id="33-literal-listener-p_l_0">3.3 Literal Listener $P_{L_0}$<a hidden class="anchor" aria-hidden="true" href="#33-literal-listener-p_l_0">#</a></h4>
 <p>The <strong>literal listener</strong> interprets utterances based on their literal meaning (See SECTION 4.2 for its components and calculations). Their interpretation rule is:</p>
 <p>$$
 P_{L_0}(m \mid u) = \delta_{m \in \llbracket u \rrbracket} \cdot P(m)
 $$</p>
 <p>This means the listener updates their prior beliefs $P(m)$
-only for meanings that are <strong>literally compatible</strong> with the utterance <em>u</em>. Here, $ \delta_{m \in \llbracket u \rrbracket} $ is an indicator function that returns 1 if $ m \in \llbracket u \rrbracket $, and 0 otherwise.</p>
+only for meanings that are <strong>literally compatible</strong> with the utterance <em>u</em>. Here, $\delta_{m \in \llbracket u \rrbracket}$ is an indicator function that returns 1 if $m \in \llbracket u \rrbracket$, and 0 otherwise.</p>
 <p>This step enforces the <strong>Gricean Quality maxim</strong>, ruling out meanings that are literally false.</p>
 <h4 id="34-pragmatic-speaker--p_s_1-">3.4 Pragmatic Speaker $\ P_{S_1} $<a hidden class="anchor" aria-hidden="true" href="#34-pragmatic-speaker--p_s_1-">#</a></h4>
 <p>The <strong>pragmatic speaker</strong> reasons about the literal listener’s interpretation to choose an utterance that best conveys the intended meaning $m$ (See SECTION 4.3 for more details). The speaker is modeled as a utility-maximizing agent:</p>

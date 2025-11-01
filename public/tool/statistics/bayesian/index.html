@@ -85,6 +85,23 @@ model &lt;- brm(formula = strategy ~ face * number * QUD &#43; (1 &#43; face | s
 
     </style>
 </noscript>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$','$$'], ['\\[','\\]']],
+      processEscapes: true,
+      packages: {'[+]': ['ams']},
+      macros: {
+        llbracket: '\\mathopen{\\lbrack\\!\\lbrack}',
+        rrbracket: '\\mathclose{\\rbrack\\!\\rbrack}'
+      }
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+
 </head>
 
 <body class="" id="top">
@@ -155,6 +172,8 @@ model &lt;- brm(formula = strategy ~ face * number * QUD &#43; (1 &#43; face | s
         </ul>
     </nav>
 </header>
+
+
 <main class="main">
 
 <article class="post-single">
