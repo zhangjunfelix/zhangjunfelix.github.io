@@ -2,34 +2,40 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Psycholinguistics Experiments on Jun Zhang</title>
-    <link>http://localhost:1313/tool/experiments/</link>
+    <link>https://zhangjunfelix.github.io/tool/experiments/</link>
     <description>Recent content in Psycholinguistics Experiments on Jun Zhang</description>
     <generator>Hugo -- 0.151.0</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Jul 2025 13:52:18 -0400</lastBuildDate>
-    <atom:link href="http://localhost:1313/tool/experiments/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 01 Jun 2026 21:20:46 +0800</lastBuildDate>
+    <atom:link href="https://zhangjunfelix.github.io/tool/experiments/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Eyelink Date Viewer tutorial</title>
-      <link>http://localhost:1313/tool/experiments/dv_tutorial/</link>
-      <pubDate>Sat, 19 Jul 2025 13:52:18 -0400</pubDate>
-      <guid>http://localhost:1313/tool/experiments/dv_tutorial/</guid>
-      <description>&lt;h2 id=&#34;data-viewer-a-beginners-guide-to-eye-tracking-analysis&#34;&gt;Data Viewer: A Beginner&amp;rsquo;s Guide to Eye-Tracking Analysis&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/playlist?list=PLOdF-B36TwsqdfpUssFpXNsV3MC5QtHa9&#34;&gt;video link&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Welcome to the first tutorial in our &lt;strong&gt;Data Viewer for Beginners&lt;/strong&gt; series. If you&amp;rsquo;re new to eye-tracking analysis or just getting started with &lt;strong&gt;SR Research’s Data Viewer&lt;/strong&gt;, this guide is for you.&lt;/p&gt;
-&lt;p&gt;In this post, you’ll learn:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;What Data Viewer is&lt;/li&gt;
-&lt;li&gt;What kinds of eye-tracking data it can analyze&lt;/li&gt;
-&lt;li&gt;How it helps researchers visualize and extract insights&lt;/li&gt;
-&lt;li&gt;Why it&amp;rsquo;s one of the most widely used tools for processing EyeLink data&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Let’s take a first look at what makes Data Viewer so powerful and beginner-friendly.&lt;/p&gt;</description>
+      <title>JsPsych</title>
+      <link>https://zhangjunfelix.github.io/tool/experiments/jspsych/</link>
+      <pubDate>Mon, 01 Jun 2026 21:20:46 +0800</pubDate>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/jspsych/</guid>
+      <description>&lt;h2 id=&#34;1-creating-an-experiment-the-timeline&#34;&gt;1. Creating an Experiment: The Timeline&lt;/h2&gt;
+&lt;p&gt;On my computer, jsPsych is used with &lt;strong&gt;npm + Vite&lt;/strong&gt;, not with CDN scripts.&lt;/p&gt;
+&lt;p&gt;This means:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;type&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;jsPsychHtmlKeyboardResponse&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;should be written as:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;type&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;htmlKeyboardResponse&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;And the plugins are imported at the top of the JavaScript file.&lt;/p&gt;
+&lt;p&gt;A typical JavaScript file begins like this:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;import&lt;/span&gt; { &lt;span style=&#34;color:#a6e22e&#34;&gt;initJsPsych&lt;/span&gt; } &lt;span style=&#34;color:#a6e22e&#34;&gt;from&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;jspsych&amp;#34;&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;import&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;htmlKeyboardResponse&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;from&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;@jspsych/plugin-html-keyboard-response&amp;#34;&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;import&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;imageKeyboardResponse&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;from&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;@jspsych/plugin-image-keyboard-response&amp;#34;&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;import&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;jspsych/css/jspsych.css&amp;#34;&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The experiment is loaded from &lt;code&gt;index.html&lt;/code&gt; like this:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;type&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;module&amp;#34;&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;src&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;./timeline_overview.js&amp;#34;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt;&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h3 id=&#34;a-single-trial&#34;&gt;A Single Trial&lt;/h3&gt;
+&lt;p&gt;A trial is an object describing one step in the experiment. The most important feature is the &lt;code&gt;type&lt;/code&gt; parameter, which tells jsPsych which plugin to use.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Designing Experimental Surveys in Qualtrics</title>
-      <link>http://localhost:1313/tool/experiments/qualtrics/</link>
+      <link>https://zhangjunfelix.github.io/tool/experiments/qualtrics/</link>
       <pubDate>Sat, 24 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tool/experiments/qualtrics/</guid>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/qualtrics/</guid>
       <description>&lt;h2 id=&#34;-overview&#34;&gt;🧠 Overview&lt;/h2&gt;
 &lt;p&gt;This tutorial provides a comprehensive guide to building an experimental survey in &lt;strong&gt;Qualtrics&lt;/strong&gt;, specifically designed for testing how &lt;strong&gt;speaker identity&lt;/strong&gt; influences listeners’ judgments of &lt;strong&gt;informativeness&lt;/strong&gt; in varied &lt;strong&gt;face contexts&lt;/strong&gt;. It integrates methodological strategies, Qualtrics configurations, and deployment on &lt;strong&gt;Amazon Mechanical Turk (MTurk)&lt;/strong&gt;.&lt;/p&gt;
 &lt;hr&gt;
@@ -51,22 +57,10 @@
 &lt;p&gt;Each speaker (Emily, Meilin) should have the following 4 sub-blocks:&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Eyelink Experimental Builder tutorial</title>
-      <link>http://localhost:1313/tool/experiments/eb_tutorials/</link>
-      <pubDate>Tue, 28 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tool/experiments/eb_tutorials/</guid>
-      <description>&lt;h2 id=&#34;introduction-to-experiment-builder-a-step-by-step-guide&#34;&gt;Introduction to Experiment Builder: A Step-by-Step Guide&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/playlist?list=PLOdF-B36TwspI-XgKuRC2xFfa768Lsngv&#34;&gt;video link&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id=&#34;overview&#34;&gt;Overview&lt;/h3&gt;
-&lt;p&gt;This tutorial provides a fundamental understanding of the Experiment Builder software. You&amp;rsquo;ll learn about its user interface, core components, and how to structure experiments using sequences, triggers, and data sources.&lt;/p&gt;
-&lt;h3 id=&#34;introduction-to-experiment-builder&#34;&gt;Introduction to Experiment Builder&lt;/h3&gt;
-&lt;p&gt;Welcome to the Experiment Builder introductory tutorial series! This guide will walk you through the basics of using Experiment Builder, a Python-based programming environment with a graphical drag-and-drop interface designed for creating experimental designs.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Pre-registration</title>
-      <link>http://localhost:1313/tool/experiments/pre_registration/</link>
+      <link>https://zhangjunfelix.github.io/tool/experiments/pre_registration/</link>
       <pubDate>Sat, 03 Feb 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tool/experiments/pre_registration/</guid>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/pre_registration/</guid>
       <description>&lt;h1 id=&#34;preregistration&#34;&gt;Preregistration&lt;/h1&gt;
 &lt;p&gt;Preregistration is the practice of documenting your research plan at the beginning of your study and storing that plan in a read-only public repository, such as &lt;a href=&#34;https://osf.io/registries?view_only=&#34;&gt;OSF Registries&lt;/a&gt; or &lt;a href=&#34;https://aspredicted.org/&#34;&gt;As Predicted.org&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt;
@@ -127,9 +121,9 @@
     </item>
     <item>
       <title>OpenSesame</title>
-      <link>http://localhost:1313/tool/experiments/opensesame/</link>
+      <link>https://zhangjunfelix.github.io/tool/experiments/opensesame/</link>
       <pubDate>Tue, 15 Aug 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tool/experiments/opensesame/</guid>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/opensesame/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;https://osdoc.cogsci.nl/4.0/&#34;&gt;OpenSesame&lt;/a&gt; is a program to create experiments for psychology, neuroscience, and experimental economics.&lt;/p&gt;
 &lt;p&gt;It does not require coding skills to create psycholinguistics experiments and is particularly friendly to beginners with a comprehensive graphical, point-and-click interface.&lt;/p&gt;
 &lt;p&gt;You can find tutorials and example experiments on the website that are highly useful in learning to build your own experiments.&lt;/p&gt;
@@ -137,9 +131,9 @@
     </item>
     <item>
       <title>Self paced reading</title>
-      <link>http://localhost:1313/tool/experiments/spr/</link>
+      <link>https://zhangjunfelix.github.io/tool/experiments/spr/</link>
       <pubDate>Tue, 15 Aug 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tool/experiments/spr/</guid>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/spr/</guid>
       <description>&lt;h3 id=&#34;self-paced-reading&#34;&gt;Self-Paced Reading&lt;/h3&gt;
 &lt;p&gt;Self-paced reading (SPR) is relatively crude-grained in the behavioral data it provides. Nevertheless, it remains one of the most accessible tools for beginners conducting experimental language research.&lt;/p&gt;
 &lt;p&gt;Below are some helpful resources for learning and implementing SPR experiments:&lt;/p&gt;
@@ -157,9 +151,9 @@
     </item>
     <item>
       <title>Mousetracking</title>
-      <link>http://localhost:1313/tool/experiments/mousetracking/</link>
+      <link>https://zhangjunfelix.github.io/tool/experiments/mousetracking/</link>
       <pubDate>Fri, 11 Aug 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tool/experiments/mousetracking/</guid>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/mousetracking/</guid>
       <description>&lt;h3 id=&#34;mouse-tracking-technique-in-cognitive-research&#34;&gt;Mouse-Tracking Technique in Cognitive Research&lt;/h3&gt;
 &lt;p&gt;Learning about the &lt;strong&gt;mouse-tracking technique&lt;/strong&gt; is motivated by my interest in discovering cognitive processes involved in interpreting scalar quantifiers. &lt;em&gt;Tomlinson et al. (2013)&lt;/em&gt; is a key reference.&lt;/p&gt;
 &lt;p&gt;In my work, I used &lt;strong&gt;OpenSesame&lt;/strong&gt; (Mathôt et al., 2012) together with the &lt;strong&gt;mousetrap plugin&lt;/strong&gt; (Kieslich &amp;amp; Henninger, 2017).&lt;/p&gt;
@@ -174,27 +168,6 @@
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Mouse-tracking: A practical guide to implementation and analysis&lt;/strong&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Eyetracking</title>
-      <link>http://localhost:1313/tool/experiments/eyetracking/</link>
-      <pubDate>Sat, 17 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tool/experiments/eyetracking/</guid>
-      <description>&lt;h3 id=&#34;learning-about-eye-tracking-technique-creation-design-data-analysis&#34;&gt;Learning About Eye-Tracking Technique: creation, design, data analysis&lt;/h3&gt;
-&lt;hr&gt;
-&lt;p&gt;Learning about the &lt;strong&gt;eye-tracking technique&lt;/strong&gt; is motivated by my interest in discovering cognitive processes involved in interpreting scalar quantifiers in social contexts.&lt;/p&gt;
-&lt;p&gt;My first experiments (hopefully) are about &lt;strong&gt;perspective-taking&lt;/strong&gt; and &lt;strong&gt;interpreting scalars in social contexts&lt;/strong&gt;, a project emerging from my discussions with Prof. Gerry Altmann.&lt;/p&gt;
-&lt;p&gt;In this post, I share my experience in learning about this technique in five areas:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Reviews&lt;/li&gt;
-&lt;li&gt;Classical studies&lt;/li&gt;
-&lt;li&gt;tools to create VWP experiments&lt;/li&gt;
-&lt;li&gt;Experimental design&lt;/li&gt;
-&lt;li&gt;Data analysis&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h4 id=&#34;part-i-reviews&#34;&gt;Part I: Reviews&lt;/h4&gt;
-&lt;p&gt;video tutorials:&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
