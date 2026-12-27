@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Eyelink on Jun Zhang</title>
+    <link>https://zhangjunfelix.github.io/tool/experiments/eyelink/</link>
+    <description>Recent content in Eyelink on Jun Zhang</description>
+    <generator>Hugo -- 0.151.0</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 19 Jul 2025 13:52:18 -0400</lastBuildDate>
+    <atom:link href="https://zhangjunfelix.github.io/tool/experiments/eyelink/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eyelink Date Viewer tutorial</title>
+      <link>https://zhangjunfelix.github.io/tool/experiments/eyelink/dv_tutorial/</link>
+      <pubDate>Sat, 19 Jul 2025 13:52:18 -0400</pubDate>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/eyelink/dv_tutorial/</guid>
+      <description>&lt;h2 id=&#34;data-viewer-a-beginners-guide-to-eye-tracking-analysis&#34;&gt;Data Viewer: A Beginner&amp;rsquo;s Guide to Eye-Tracking Analysis&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/playlist?list=PLOdF-B36TwsqdfpUssFpXNsV3MC5QtHa9&#34;&gt;video link&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Welcome to the first tutorial in our &lt;strong&gt;Data Viewer for Beginners&lt;/strong&gt; series. If you&amp;rsquo;re new to eye-tracking analysis or just getting started with &lt;strong&gt;SR Research’s Data Viewer&lt;/strong&gt;, this guide is for you.&lt;/p&gt;
+&lt;p&gt;In this post, you’ll learn:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;What Data Viewer is&lt;/li&gt;
+&lt;li&gt;What kinds of eye-tracking data it can analyze&lt;/li&gt;
+&lt;li&gt;How it helps researchers visualize and extract insights&lt;/li&gt;
+&lt;li&gt;Why it&amp;rsquo;s one of the most widely used tools for processing EyeLink data&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Let’s take a first look at what makes Data Viewer so powerful and beginner-friendly.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Eyelink Experimental Builder tutorial</title>
+      <link>https://zhangjunfelix.github.io/tool/experiments/eyelink/eb_tutorials/</link>
+      <pubDate>Tue, 28 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/eyelink/eb_tutorials/</guid>
+      <description>&lt;h2 id=&#34;introduction-to-experiment-builder-a-step-by-step-guide&#34;&gt;Introduction to Experiment Builder: A Step-by-Step Guide&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/playlist?list=PLOdF-B36TwspI-XgKuRC2xFfa768Lsngv&#34;&gt;video link&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;overview&#34;&gt;Overview&lt;/h3&gt;
+&lt;p&gt;This tutorial provides a fundamental understanding of the Experiment Builder software. You&amp;rsquo;ll learn about its user interface, core components, and how to structure experiments using sequences, triggers, and data sources.&lt;/p&gt;
+&lt;h3 id=&#34;introduction-to-experiment-builder&#34;&gt;Introduction to Experiment Builder&lt;/h3&gt;
+&lt;p&gt;Welcome to the Experiment Builder introductory tutorial series! This guide will walk you through the basics of using Experiment Builder, a Python-based programming environment with a graphical drag-and-drop interface designed for creating experimental designs.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Eyetracking</title>
+      <link>https://zhangjunfelix.github.io/tool/experiments/eyelink/eyetracking/</link>
+      <pubDate>Sat, 17 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>https://zhangjunfelix.github.io/tool/experiments/eyelink/eyetracking/</guid>
+      <description>&lt;h3 id=&#34;learning-about-eye-tracking-technique-creation-design-data-analysis&#34;&gt;Learning About Eye-Tracking Technique: creation, design, data analysis&lt;/h3&gt;
+&lt;hr&gt;
+&lt;p&gt;Learning about the &lt;strong&gt;eye-tracking technique&lt;/strong&gt; is motivated by my interest in discovering cognitive processes involved in interpreting scalar quantifiers in social contexts.&lt;/p&gt;
+&lt;p&gt;My first experiments (hopefully) are about &lt;strong&gt;perspective-taking&lt;/strong&gt; and &lt;strong&gt;interpreting scalars in social contexts&lt;/strong&gt;, a project emerging from my discussions with Prof. Gerry Altmann.&lt;/p&gt;
+&lt;p&gt;In this post, I share my experience in learning about this technique in five areas:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Reviews&lt;/li&gt;
+&lt;li&gt;Classical studies&lt;/li&gt;
+&lt;li&gt;tools to create VWP experiments&lt;/li&gt;
+&lt;li&gt;Experimental design&lt;/li&gt;
+&lt;li&gt;Data analysis&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h4 id=&#34;part-i-reviews&#34;&gt;Part I: Reviews&lt;/h4&gt;
+&lt;p&gt;video tutorials:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -13,56 +13,94 @@ markup:
       unsafe: true  # Critical for preserving $ in markdown
   highlight:
     style: monokai  # Optional, but ensure no conflicting settings
+  tableOfContents:
+    startLevel: 2
+    endLevel: 2
+    ordered: false
 
-
+    
 menu:
-   main: 
-      - identifier: about
-        name: About
-        url: /about/
-        weight: 10
-      - identifier: projects
-        name: Projects
-        url: /projects/
-        weight: 20
-      - identifier: teaching
-        name: Teaching
-        url: /teaching/
-        weight: 30
-      - identifier: publications
-        name: Publications
-        url: /publications/
-        weight: 40
-      - identifier: toolbox
-        name: Toolbox
-        url: /tool/
-        weight: 50
-        children:
+  main:
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 10
+
+    - identifier: projects
+      name: Projects
+      url: /projects/
+      weight: 20
+
+    - identifier: teaching
+      name: Teaching
+      url: /teaching/
+      weight: 30
+
+    - identifier: publications
+      name: Publications
+      url: /publications/
+      weight: 40
+
+    - identifier: toolbox
+      name: Toolbox
+      url: /tool/
+      weight: 50
+      children:
         - identifier: computer
           parent: toolbox
           name: Computer
           url: /tool/computer/
           weight: 51
           home: false
+
         - identifier: experiments
           parent: toolbox
           name: Experiments
           url: /tool/experiments/
           weight: 52
           home: false
-        - identifier: statistics          
+          children:
+            - identifier: eyelink
+              parent: experiments
+              name: Eyelink
+              url: /tool/experiments/eyelink/
+              weight: 521
+              home: false
+
+            - identifier: webgazer
+              parent: experiments
+              name: WebGazer
+              url: /tool/experiments/webgazer/
+              weight: 522
+              home: false
+
+        - identifier: statistics
           parent: toolbox
           name: Statistics
           url: /tool/statistics/
           weight: 53
           home: false
-        - identifier: neuralnetworks          
+
+        - identifier: neuralnetworks
           parent: toolbox
           name: Neuralnetworks
           url: /tool/neuralnetworks/
           weight: 54
-          home: false    
+          home: false  
 
+        - identifier: RSA
+          parent: toolbox
+          name: RSA
+          url: /tool/rsa/
+          weight: 55
+          home: false
+          children:
+            - identifier: probmodel
+              parent: RSA
+              name: probmodel
+              url: /tool/RSA/probmodel/
+              weight: 551
+              home: false
 
 
 

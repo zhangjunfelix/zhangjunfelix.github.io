@@ -14,6 +14,9 @@ draft: false
    * Speaker sensitivity in pragmatic inferencing     <br>
    
 
+* **2027**
+    * *__Zhang, Jun__, & Wu, Yan.* (2027). When being informative becomes a sin: Speaker identity and pragmatic evaluation in face-threatening contexts. *Journal of Pragmatics*, 267, 107-130. [Link to fulltext](10.1016/j.pragma.2026.11.003)
+
 
 * **2025**
     * *__Zhang, Jun__, & Wu, Yan.* (2025). Conventionalization of politeness and questions under discussion in pragmatic inferencing: Interpreting scalars in interpersonal contexts. *Journal of Pragmatics*, 249, 1-22. [Link to fulltext](https://www.sciencedirect.com/science/article/abs/pii/S037821662500205X)
